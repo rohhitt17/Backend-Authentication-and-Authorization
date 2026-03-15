@@ -1,0 +1,21 @@
+//autho->what user can do
+//authen-> it is the process of verifying who the user is
+//Username+pass login
+//OPT
+//Login via Google/github
+//Token JWT
+//password-> hades password
+//bcrpyt
+//Token session
+//A Session based->Server stores session 
+//brower send cookies
+//B B token based JWT
+// client sent token via header
+//server issues token
+//Authorization->Bearer
+
+//auth->
+//user register/login->server verify cred->
+// server generates JWT ->client stores token
+//client sends token with every request
+//server verifies 
