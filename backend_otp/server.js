@@ -16,7 +16,7 @@ const transporter = nodemailer.createTransport({
   service: "gmail", // Use true for port 465, false for port 587
   auth: {
     user: "rohitsharma63561999@gmail.com",
-    pass: "otvp bhry epfy icnq",
+    pass: "otvp bhry epfy ****",
   },
 });
 app.post("/send-otp",(req,res)=>{
